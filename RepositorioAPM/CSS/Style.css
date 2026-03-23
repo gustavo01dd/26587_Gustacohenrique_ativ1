@@ -1,0 +1,12 @@
+body{
+    
+    background-image: url(/IMG/arvore.jpg);
+    background-size: 1300px;
+
+}
+.box{
+    width: 350px;
+    height: 150px;
+    background-color: rgb(210, 184, 20);
+    border-radius: 5px;
+}
